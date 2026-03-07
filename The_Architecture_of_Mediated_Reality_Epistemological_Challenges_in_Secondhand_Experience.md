@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-03-07
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398634
 **Subject:** Consciousness Studies
@@ -129,12 +129,12 @@ A sophisticated epistemology of shared knowledge requires **relational conscious
 *   Bowlby, J. (1969). *Attachment and Loss, Vol. 1*. Basic Books.
 *   Bruner, J. S. (1986). *Actual minds, possible worlds*. Harvard University Press.
 *   Clark, A. (2013). *Mindware: An introduction to the philosophy of cognitive science*. Oxford University Press.
-*   F. Dion, Ph.D. (2024). [The Enactive Observer: Quantum Perception as a Constitutive Force in Conscious Experience](https://doi.org/10.5281/zenodo.18398392). TUOS Press.
-*   F. Dion, Ph.D. (2024). [Perception Shapes Reality](https://doi.org/10.5281/zenodo.18398434). TUOS Press.
-*   F. Dion, Ph.D. (2024). [The Perceptual Contract: Mechanisms of Ontological Construction and Interpretative Sovereignty](https://doi.org/10.5281/zenodo.18398628). TUOS Press.
-*   F. Dion, Ph.D. (2024). [The Epistemology of Absence: Ontological Firewalls and Inferential Knowledge](https://doi.org/10.5281/zenodo.18398640). TUOS Press.
-*   F. Dion, Ph.D. (2024). [Inherited Scripts](https://doi.org/10.5281/zenodo.18398691). TUOS Press.
-*   F. Dion, Ph.D. (2024). [The Negotiated Nature of Reality](https://doi.org/10.5281/zenodo.18398759). TUOS Press.
+*   Dion Fryson, Ph.D. (2024). [The Enactive Observer: Quantum Perception as a Constitutive Force in Conscious Experience](https://doi.org/10.5281/zenodo.18398392). TUOS Press.
+*   Dion Fryson, Ph.D. (2024). [Perception Shapes Reality](https://doi.org/10.5281/zenodo.18398434). TUOS Press.
+*   Dion Fryson, Ph.D. (2024). [The Perceptual Contract: Mechanisms of Ontological Construction and Interpretative Sovereignty](https://doi.org/10.5281/zenodo.18398628). TUOS Press.
+*   Dion Fryson, Ph.D. (2024). [The Epistemology of Absence: Ontological Firewalls and Inferential Knowledge](https://doi.org/10.5281/zenodo.18398640). TUOS Press.
+*   Dion Fryson, Ph.D. (2024). [Inherited Scripts](https://doi.org/10.5281/zenodo.18398691). TUOS Press.
+*   Dion Fryson, Ph.D. (2024). [The Negotiated Nature of Reality](https://doi.org/10.5281/zenodo.18398759). TUOS Press.
 *   Kahneman, D. (2011). *Thinking, fast and slow*. Farrar, Straus and Giroux.
 *   Lackey, J. (2008). *Learning from words: Testimony as a source of knowledge*. Oxford University Press.
 *   Noë, A., & O'Regan, J. K. (2000). Does sensorimotor contingency theory provide a solution to the hard problem? *Journal of Consciousness Studies*.
@@ -145,4 +145,4 @@ A sophisticated epistemology of shared knowledge requires **relational conscious
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Architecture of Mediated Reality: Epistemological Challenges in Secondhand Experience*. TUOS Press. https://doi.org/10.5281/zenodo.18398634
+Dion Fryson, Ph.D. (2024). *The Architecture of Mediated Reality: Epistemological Challenges in Secondhand Experience*. TUOS Press. https://doi.org/10.5281/zenodo.18398634
